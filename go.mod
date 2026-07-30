@@ -5,7 +5,7 @@ go 1.19
 require (
 	github.com/golang-jwt/jwt/v4 v4.4.1
 	github.com/olekukonko/tablewriter v0.0.2
-	github.com/tidwall/gjson v1.6.0
+	github.com/tidwall/gjson v1.9.3
 	gopkg.in/yaml.v2 v2.2.1
 )
 
