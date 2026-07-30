@@ -1,0 +1,32 @@
+cluster: sea-staging
+
+services:
+  - name: gateway
+    owner: platform
+    env: staging
+    port: 8080
+    healthy: true
+
+  - name: inventory-api
+    owner: platform
+    env: staging
+    port: 8081
+    healthy: true
+
+  - name: billing-worker
+    owner: payments
+    env: staging
+    port: 9090
+    healthy: false
+
+  - name: audit-log
+    owner: security
+    env: staging
+    port: 9100
+    healthy: true
+
+  - name: notifier
+    owner: growth
+    env: staging
+    port: 7000
+    healthy: false

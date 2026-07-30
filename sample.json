@@ -1,0 +1,11 @@
+{
+  "cluster": "sea-staging",
+  "region": "ap-south-1",
+  "services": [
+    { "name": "gateway", "port": 8080, "tags": ["edge", "public"] },
+    { "name": "inventory-api", "port": 8081, "tags": ["internal"] },
+    { "name": "billing-worker", "port": 9090, "tags": ["internal", "pci"] },
+    { "name": "audit-log", "port": 9100, "tags": ["internal", "compliance"] },
+    { "name": "notifier", "port": 7000, "tags": ["internal"] }
+  ]
+}
